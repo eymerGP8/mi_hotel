@@ -1,0 +1,13 @@
+
+.footer{
+   background-color: rgb(116, 69, 119);
+  
+}
+
+.footer-parrafo{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    color: black;
+}

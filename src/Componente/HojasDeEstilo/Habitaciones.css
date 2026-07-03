@@ -1,0 +1,29 @@
+.container-habitaciones{
+
+    width: 1010px;
+    height: 368px;
+    margin: 10px 10px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    box-shadow: 0 3px 13px 1px rgb(0 0 0 / 9%);
+    border: 3px solid black;
+
+}
+
+
+.imagenes-habitacion{
+
+     height: 100%;
+    width: 80%;
+
+}
+
+.nombre-parrafo{
+    color: black;
+}
+
+p{
+    color: black;
+}

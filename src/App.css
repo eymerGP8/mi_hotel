@@ -1,0 +1,50 @@
+.container {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+  box-sizing: border-box;
+
+}
+
+.h{
+  background-color:rgb(96, 48, 230) ;
+    display: flex;
+  flex-direction: row;
+}
+
+
+.nav , ul {
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  padding:10px;
+  margin: 0;
+  list-style: none;
+
+  
+}
+
+.nav a{
+  text-decoration: none;
+  color: darkblue;
+ 
+  
+}
+
+.nav a:hover{
+  background-color: aqua;
+  padding: 22px;
+  overflow: hidden;
+}
+
+h2{
+  color: black;
+}
+
